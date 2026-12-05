@@ -1,8 +1,12 @@
 // Brondata en instellingen voor het Archiefwet 2026-overzicht.
 // Laatst gecontroleerd en bijgewerkt op: zie LAST_UPDATED.
 
-const APP_VERSION = "3.0.0"; // SemVer: v2.x = versie met concept-Regeling; v3.0.0 = definitieve Archiefregeling 2026. Bij major-bump KEY mee-bumpen (zie onder).
-const LAST_UPDATED = "23 november 2026";
+const APP_VERSION = "3.0.0"; 
+// SemVer: v2.x = versie met concept-Regeling; v3.0.0 = definitieve Archiefregeling 2026. Bij major-bump KEY mee-bumpen (zie onder).
+// Major-bump: verhoog de eerste versiecomponent (Vx.y.z) x bij grote wijzigingen in de Archiefregeling 2026, datastructuur of andere fundamentele onderdelen.
+// Minor-bump: verhoog de tweede versiecomponent (Vx.y.z) y bij kleinere wijzigingen of toevoegingen in de Archiefregeling 2026, functionaliteit of inhoud, achterwaarts compatibel.
+// Minor-bump: verhoog de tweede versiecomponent (Vx.y.z) z bij kleinere wijzigingen of toevoegingen in de Archiefregeling 2026, tikfouten, documentatie of andere niet-essentiële aanpassingen.
+const LAST_UPDATED = "5 december 2026";
 const KEY = "archiefwet2026.v" + APP_VERSION.split(".")[0];
 
 const SOURCES = {
