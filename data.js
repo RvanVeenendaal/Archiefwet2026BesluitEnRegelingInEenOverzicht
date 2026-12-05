@@ -90,14 +90,25 @@ const U = {
   naOpenbaarheid: "https://www.nationaalarchief.nl/archiveren/kennisbank/openbaarheid-overbrenging",
   mdtoFaq: "https://nationaalarchief.github.io/MDTO-Veelgestelde-vragen/",
   mdtoGh: "https://github.com/NationaalArchief",
-  siptt: "https://github.com/OpenIPC/sip-tt"
+  siptt: "https://github.com/OpenIPC/sip-tt",
+  checklistAw: "https://www.nationaalarchief.nl/archiveren/kennisbank/archiefwet-2026-hulpmiddelen",
+  factsheetAw: "https://www.nationaalarchief.nl/sites/default/files/field-file/260706%20Factsheet_OCW%20archiefwet%2085766%20TG.pdf",
+  dutoChat: "https://kiacommunity.nl/groups/424-handreiking-duto-van-chatberichten/welcome",
+  algoritmes: "https://www.nationaalarchief.nl/archiveren/nieuws/hoe-houd-je-algoritmes-duurzaam-toegankelijk",
+  dutoAi: "https://kiacommunity.nl/documents/75792",
+  tkAwGh: "https://github.com/RijksICTGilde/toetsingskader-archiefwet"
 };
 
 // Instrumentarium en hulpmiddelen: dwarsdoorsnede over alle onderwerpen heen.
 const TOOLBOX = [
   { g:"Kapstok voor passende maatregelen", items:[
+    H("Factsheet Archiefwet 2026 (OCW, juli 2026)",{u:U.factsheetAw,d:"Korte factsheet van het ministerie van OCW: wat verandert er per 1 januari 2027 voor archiefformers, toezichthouders en archiefdiensten. Goed beginnerspunt bij de implementatie."}),
+    H("Checklist Archiefwet 2026 (OCW, gelanceerd 1 december 2026)",{u:U.checklistAw,d:"Hulpmiddel binnen het implementatieprogramma van OCW: per verplichting het wetsartikel, of de verplichting nieuw, aangepast of onveranderd is, de ingangsdatum en de doelgroep. Te gebruiken als self-assessment van uw eigen organisatie. Downloadbaar als dynamisch Excel-bestand en als statische PDF. Nadrukkelijk geen juridisch bindend document, maar een work-in-progress; feedback welkom via archiefwet@minocw.nl."}),
     H("DUTO-raamwerk (Duurzaam Toegankelijke Overheidsinformatie)",{u:U.duto,d:"Vertaalt 'passende maatregelen' in modeleisen per proces (registreren, vernietigen, bewaren, migreren, ter beschikking stellen), inclusief een risicobeoordeling; toe te passen volgens archiving by design én op bestaande systemen."}),
-    H("DUTO-quickscan (risicobeoordeling)",{u:U.dutoQuickscan,d:"Snelle, globale risicoscan binnen een bepaalde scope: inzicht in de belangrijkste risico's voor duurzame toegankelijkheid en de daarbij passende maatregelen. Een quickscan is geen vorm van toezicht."})
+    H("DUTO-quickscan (risicobeoordeling)",{u:U.dutoQuickscan,d:"Snelle, globale risicoscan binnen een bepaalde scope: inzicht in de belangrijkste risico's voor duurzame toegankelijkheid en de daarbij passende maatregelen. Een quickscan is geen vorm van toezicht."}),
+    H("Handreiking DUTO van chatberichten (modules 1–5; herziening 2026, Standaardisatieraad NA)",{u:U.dutoChat,d:"Praktische handreiking voor het duurzaam toegankelijk maken en houden van chatberichten als onderdeel van het DUTO-raamwerk: beleid, wettelijke kaders en technische maatregelen."}),
+    H("Handreiking Duurzame toegankelijkheid van algoritmes (in ontwikkeling; modules 1–4, 2026)",{u:U.algoritmes,d:"Kennisproduct van het Nationaal Archief over het 'by design' duurzaam toegankelijk inrichten van algoritmische systemen; onderdeel van de DUTO-kennisproducten."}),
+    H("DUTO-vraagstukken bij gebruik van AI (kennisproduct in ontwikkeling, Standaardisatieraad NA)",{u:U.dutoAi,d:"Agendastuk over de DUTO-implicaties van kunstmatige intelligentie; er is nog weinig gestolde kennis, het kennisproduct wordt nog uitgewerkt."})
   ]},
   { g:"Metadata en ordening", items:[
     H("MDTO (Metagegevens voor Duurzaam Toegankelijke Overheidsinformatie) + Stappenplan toepassen MDTO (23 juni 2026)",{u:U.mdto,d:"Normerend metadataschema (NEN-ISO 23081-1) met XML-schema en SIP-specificatie voor uitwisseling tussen systemen." }),
@@ -135,6 +146,7 @@ const TOOLBOX = [
   ]},
   { g:"Toezicht, melding en handhaving", items:[
     H("Toetsingskader Archiefwet 2026 (Inspectie Overheidsinformatie en Erfgoed, live sinds 23 november 2026)",{u:U.tkAw,d:"Maakt de open normen uit de Archiefwet 2026 concreet en toetsbaar: per onderwerp de geldende voorschriften plus de criteria en indicatoren waarmee de Inspectie naleving beoordeelt. Ook te gebruiken om de eigen informatiehuishouding op orde te brengen. Open source: RijksICTGilde/toetsingskader-archiefwet op GitHub." }),
+    H("Toetsingskader Archiefwet 2026 — open source op GitHub (RijksICTGilde)",{u:U.tkAwGh,d:"De website van het toetsingskader is als open source (statische Hugo-site) beschikbaar op GitHub: broncode inzien of zelf hosten." }),
     H("Meldpagina meldplicht informatie-incidenten (Inspectie IOE)",{u:U.ioeMeld,d:"Vanaf 1 januari 2027 meldt u een (informatie)incident binnen 72 uur na ontdekking bij de Inspectie." }),
     H("Toezichtkader en escalatiebeleid Inspectie",{u:U.ioeEscalatie,d:"Hoe de Inspectie optreedt bij tekortkomingen: toezicht intensiveren of bestuursrechtelijke maatregelen, waaronder de bestuurlijke boete (Wet 10.3)." })
   ]},
@@ -257,7 +269,9 @@ const phases = [
       H("DUTO (Duurzaam Toegankelijke Overheidsinformatie) volgens archiving by design en bij inkoop",{u:U.duto,d:"Pas het raamwerk toe bij (her)ontwerp van systemen; de DUTO-risicobeoordeling bepaalt hoe zwaar de maatregelen per categorie moeten zijn."}),
       H("DUTO-quickscan als snelle risicoscan",{u:U.dutoQuickscan,d:"Snel globaal inzicht in de risico's voor duurzame toegankelijkheid binnen een scope, met concrete maatregelen; geen vorm van toezicht."}),
       H("EU/EER-opslag vastleggen in verwerkersovereenkomsten",{d:"Regeling 2.1: opslag en verwerking binnen de EU/EER of een land met een adequaatheidsbesluit."}),
-      H("Jaarlijkse steekproefexport",{d:"Test dat u op verzoek een juiste en volledige weergave of export kunt leveren (Regeling 2.4)."})
+      H("Jaarlijkse steekproefexport",{d:"Test dat u op verzoek een juiste en volledige weergave of export kunt leveren (Regeling 2.4)."}),
+      H("Handreiking DUTO van chatberichten",{u:U.dutoChat,d:"DUTO-toepassing voor chatberichten: beleid, wettelijke kaders en technische maatregelen om chat duurzaam toegankelijk te houden."}),
+      H("Handreiking Duurzame toegankelijkheid van algoritmes en DUTO bij AI",{u:U.algoritmes,d:"Voor systemen met algoritmes of AI: richt informatiebeheer 'by design' duurzaam toegankelijk in; zie ook de DUTO-AI-vraagstukken van de Standaardisatieraad NA."})
     ]},
   { id:"metadata", title:"Ordening en metadata",
     doel:"Documenten voorzien van metadata en een plek in een ordeningsstructuur, zodat ze vindbaar en te verantwoorden zijn.",
@@ -639,7 +653,8 @@ const phases = [
     ],
     tools:[
       H("KIA (Kenniscommunity Informatie en Archief) en Leerhuis Informatiehuishouding",{u:U.voorbereiden,d:"Kenniscommunity Informatie en Archief en het Leerhuis Informatiehuishouding volgen het invoeringstraject."}),
-      H("Timingstabel in de gaten houden",{u:U.thema,d:"Inwerkingtreding voorzien op 1 januari 2027; binnen twee jaar: gemeenschappelijke regelingen aanpassen (Wet 12.1) en archivarissen aanwijzen (Wet 12.4–12.7); overgangsrecht voor selectielijsten, openbaarheidsbeperkingen en de oude twintigjaarstermijn (Wet 12.2, 12.3, 12.8)."})
+      H("Timingstabel in de gaten houden",{u:U.thema,d:"Inwerkingtreding voorzien op 1 januari 2027; binnen twee jaar: gemeenschappelijke regelingen aanpassen (Wet 12.1) en archivarissen aanwijzen (Wet 12.4–12.7); overgangsrecht voor selectielijsten, openbaarheidsbeperkingen en de oude twintigjaarstermijn (Wet 12.2, 12.3, 12.8)."}),
+      H("Checklist Archiefwet 2026 (OCW) als self-assessment",{u:U.checklistAw,d:"Gelanceerd 1 december 2026: per verplichting het artikel, of deze nieuw/aangepast/onveranderd is, de ingangsdatum en de doelgroep. Vergelijk hiermee hoe uw organisatie ervoor staat ten opzichte van 1 januari 2027; geen juridisch bindend document."})
     ]}
  ]}
 ];
